@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/385bll2mpgjz_.css","style"]
+:HL["/_next/static/chunks/07i3_dwsag4lp.css","style"]
+:HL["/fonts/mona-sans/MonaSans-SemiBold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/mona-sans/MonaSans-Medium.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/brand/assetflow-logo-ink.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"editions","h":96,"c":"$Q2"}]]
+0:{"b":"OgWXSRSV_pOskgYtPH_1v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
